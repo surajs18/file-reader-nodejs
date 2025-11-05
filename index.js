@@ -7,7 +7,7 @@ async function examples() {
     // Example 1: Vertical mapping (first row as headers)
     console.log("=== VERTICAL MAPPING EXAMPLE ===");
     const verticalData = await parseExcel({
-      path: "./items.xlsx",
+      path: "./Sample.xlsx",
       mode: "vertical",
       outputFile: "output-vertical.json",
     });
@@ -16,7 +16,7 @@ async function examples() {
     // Example 2: Horizontal mapping (first column as keys)
     console.log("\n=== HORIZONTAL MAPPING EXAMPLE ===");
     const horizontalData = await parseExcel({
-      path: "./items.xlsx",
+      path: "./Sample.xlsx",
       mode: "horizontal",
       outputFile: "output-horizontal.json",
     });
@@ -28,7 +28,7 @@ async function examples() {
     // Example 3: Raw format (no mapping)
     console.log("\n=== RAW FORMAT EXAMPLE ===");
     const rawData = await parseExcel({
-      path: "./items.xlsx",
+      path: "./Sample.xlsx",
       mode: null, // or "raw"
       outputFile: "output-raw.json",
     });
@@ -37,7 +37,7 @@ async function examples() {
     // Example 4: Just get data without writing to file
     console.log("\n=== GET DATA ONLY (NO FILE OUTPUT) ===");
     const dataOnly = await parseExcel({
-      path: "./items.xlsx",
+      path: "./Sample.xlsx",
       mode: "vertical",
       // No outputFile specified
     });

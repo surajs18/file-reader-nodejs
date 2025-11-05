@@ -22,13 +22,13 @@ npm install xlsx-to-json-parser
 
 ```bash
 # Vertical mode (first row as column headers)
-node v1.js vertical
+node test2.js vertical
 
 # Horizontal mode (first column as row keys)
-node v1.js horizontal
+node test2.js horizontal
 
 # Raw mode (preserve original cell structure)
-node v1.js raw
+node test2.js raw
 ```
 
 ### Programmatic API
@@ -140,7 +140,7 @@ Preserves the original cell structure with row and cell IDs.
 - `options.mode` (string, optional): Reading mode - `"vertical"`, `"horizontal"`, or `null`
 - `options.outputFile` (string, optional): Path to save JSON output
 
-**Returns:** Promise<Object> - Parsed JSON data
+**Returns:** Promise`<Object>` - Parsed JSON data
 
 ### Individual Functions
 

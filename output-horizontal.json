@@ -1,398 +1,57 @@
 {
-  "path": "./items.xlsx",
+  "path": "./Sample.xlsx",
   "sheets": [
     {
       "id": 0,
-      "name": "Items",
+      "name": "Vertical",
       "data": {
         "Name": [
-          "Category Id",
-          "Price",
-          "Original Price",
-          "Image",
-          "Tag",
-          "Food Type",
-          "Description",
-          "Item Type",
-          "Shortname",
-          "Pos Code",
-          "Handle",
-          "Sort Order",
-          "Video",
-          "Is Active",
-          "Is Customizable",
-          "Tax Ids"
+          "Age",
+          "City"
         ],
-        "71% Dark chocolate": [
-          11,
-          295.76,
-          1
+        "John": [
+          25,
+          "New York"
         ],
-        "Almond Instant coffee": [
-          8,
-          250,
-          1
+        "Jane": [
+          30,
+          "London"
+        ]
+      }
+    },
+    {
+      "id": 1,
+      "name": "Vertical-Copy",
+      "data": {
+        "Name": [
+          "Age",
+          "City"
         ],
-        "Americano": [
-          2,
-          99,
-          4
+        "John": [
+          25,
+          "New York"
         ],
-        "Bada-mee": [
-          4,
-          165,
-          "https://drive.google.com/file/d/1R-XzViBw_4rRTVA8PpDrkTAspeMI0gsW/view?usp=drive_link",
-          4
+        "Jane": [
+          30,
+          "London"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "name": "Horizontal",
+      "data": {
+        "Name": [
+          "John",
+          "Jane"
         ],
-        "Bahama Mama": [
-          3,
-          200,
-          "https://drive.google.com/file/d/1Z9MYe1Ad4E9Wb-S68apRmX73LQduB3qs/view?usp=drive_link",
-          4
+        "Age": [
+          25,
+          30
         ],
-        "Bamboo notebook & pen": [
-          17,
-          465,
-          1
-        ],
-        "Biscoff crumble brownie": [
-          7,
-          120,
-          "https://drive.google.com/file/d/1xeESRgKuJecuWRjG3lijjGbdGK3AQX0z/view?usp=drive_link",
-          4
-        ],
-        "Butter coffee": [
-          2,
-          120,
-          4
-        ],
-        "Cappuccino": [
-          4,
-          155,
-          4
-        ],
-        "Caramel crème brulee": [
-          4,
-          165,
-          "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
-          4
-        ],
-        "Chilli cheese sandwich": [
-          7,
-          140,
-          "https://drive.google.com/file/d/1zlIu6Is5UGMaFwvegy7mIKtkJL8DXISc/view?usp=drive_link",
-          4
-        ],
-        "Classic brownie": [
-          7,
-          120,
-          "https://drive.google.com/file/d/1zlIu6Is5UGMaFwvegy7mIKtkJL8DXISc/view?usp=drive_link",
-          4
-        ],
-        "Classic Protien bowl": [
-          18,
-          150,
-          "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
-          4
-        ],
-        "Coffee cocoa": [
-          11,
-          84.57,
-          4
-        ],
-        "Cold brew on rocks": [
-          3,
-          200,
-          "https://drive.google.com/file/d/1qi25XQrc-tpu7e7euyaZppyqhhj5q0DJ/view?usp=drive_link",
-          4
-        ],
-        "Cranberry": [
-          11,
-          84.57,
-          1
-        ],
-        "Creamy coriander bun": [
-          7,
-          190,
-          "https://drive.google.com/file/d/10zH4qRvICk9lRc1whxNua4wkYdmNhMtQ/view?usp=drive_link",
-          4
-        ],
-        "Crème ambree": [
-          7,
-          180,
-          "https://drive.google.com/file/d/1W3GFNqpAtaWji4GKfbeTCO4Vt2hMRCjE/view?usp=sharing",
-          4
-        ],
-        "Cremy Mushroom sandwich": [
-          7,
-          140,
-          "https://drive.google.com/file/d/16DkKQkAPogk6cdzToouelZVN_MxhT4HX/view?usp=drive_link",
-          4
-        ],
-        "Double cocoa": [
-          11,
-          84.57,
-          1
-        ],
-        "Espresso": [
-          2,
-          70,
-          4
-        ],
-        "Extra cup": [
-          15,
-          10,
-          4
-        ],
-        "Gud gum Lemon": [
-          12,
-          83.9,
-          1
-        ],
-        "Gud gum mint": [
-          12,
-          83.9,
-          1
-        ],
-        "Gud gum Rasberry": [
-          12,
-          83.9,
-          1
-        ],
-        "Gud gum Straberry": [
-          12,
-          83.9,
-          1
-        ],
-        "Hazelnut dark choclate": [
-          11,
-          317.8,
-          1
-        ],
-        "Hazelnut instant coffee": [
-          8,
-          250,
-          1
-        ],
-        "Hot Chocolate": [
-          6,
-          290,
-          "https://thehiddenveggies.com/wp-content/uploads/2020/12/vegan-hot-chocolate-sq.jpg",
-          "chocolate",
-          "veg",
-          "Rich and velvety hot chocolate for non-coffee lovers.",
-          "product",
-          "Hot Chocolate",
-          "P0003",
-          "Hot Chocolate",
-          1,
-          "https://www.yout-ube.com/watch?v=RcywJvBZsY8",
-          true,
-          true,
-          4
-        ],
-        "Iced almond Latte": [
-          5,
-          149,
-          "https://drive.google.com/file/d/1R-XzViBw_4rRTVA8PpDrkTAspeMI0gsW/view?usp=drive_link",
-          4
-        ],
-        "Iced Americano": [
-          3,
-          120,
-          4
-        ],
-        "iced caramel latte": [
-          5,
-          190,
-          "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
-          4
-        ],
-        "Iced chocolate": [
-          6,
-          290,
-          "https://drive.google.com/file/d/1jUVfMsx6sa_g26YP5ioclGbtl0kQYYYR/view?usp=drive_link",
-          4
-        ],
-        "Iced Hazelnut Latte": [
-          5,
-          190,
-          "https://drive.google.com/file/d/1OLBZROLSJ5k0IjmMa542lfQEBKz5HIvR/view?usp=drive_link",
-          4
-        ],
-        "Iced mocha": [
-          5,
-          190,
-          4
-        ],
-        "Iced sakkath latte": [
-          5,
-          190,
-          4
-        ],
-        "Iced vanilla latte": [
-          5,
-          190,
-          "https://drive.google.com/file/d/1cTQZI_DgfOPCxREPgjeXDSd0dxtTI3EI/view?usp=drive_link",
-          4
-        ],
-        "Iced vietnamese": [
-          5,
-          210,
-          "https://drive.google.com/file/d/1P28GWSLk1oyUaYZyWN0d4CjnP0gC2d1-/view?usp=drive_link",
-          4
-        ],
-        "Korean crèam cheese": [
-          7,
-          175,
-          "https://drive.google.com/file/d/1cYq3rdFh7nqGoBjjC2EtjjC932txXPFq/view?usp=drive_link",
-          4
-        ],
-        "Malnad Magic": [
-          4,
-          120,
-          "https://drive.google.com/file/d/1urS5cUJihnl2TZrCDZUwXIxV-kBxoDif/view?usp=drive_link",
-          4
-        ],
-        "Mocha mystery": [
-          4,
-          165,
-          "https://drive.google.com/file/d/1U8zne6k1PWunSP6M9-EsM1J5U6CkVWpj/view?usp=drive_link",
-          4
-        ],
-        "Mushroom bomb": [
-          7,
-          180,
-          "https://drive.google.com/file/d/1Jytv7r7sbWjlnZ3w1YhqljizLV2c6-Gt/view?usp=drive_link",
-          4
-        ],
-        "Northern Lights": [
-          3,
-          220,
-          "https://plantslife.me/wp-content/uploads/2025/02/danrus29_The_Benefits_of_Coffee_with_Cloves_and_How_to_Make_It_ef08f885-d3b2-4477-8edc-501247eca349-768x768.png",
-          "classic",
-          "veg",
-          "Strong black coffee inspired by Nordic brews.",
-          "product",
-          "Northern Lights",
-          "P0002",
-          "Northern Lights",
-          1,
-          "https://www.yout-ube.com/watch?v=UxwscVIZ8Qg",
-          true,
-          4
-        ],
-        "Nutella lava brownie": [
-          7,
-          140,
-          "https://drive.google.com/file/d/1ibS3P0hAaDYPKhG8xk7WiBV5-tqcxUmI/view?usp=drive_link",
-          4
-        ],
-        "Nutty Nirvana": [
-          4,
-          165,
-          "https://drive.google.com/file/d/1OLBZROLSJ5k0IjmMa542lfQEBKz5HIvR/view?usp=drive_link",
-          "nutty",
-          "veg",
-          "A nut-flavored coffee with creamy milk.",
-          "product",
-          "Nutty Nirvana",
-          "P0001",
-          "Nutty Nirvana",
-          1,
-          "https://www.yout-ube.com/watch?v=RcywJvBZsY8",
-          true,
-          true,
-          4
-        ],
-        "OG cold coffee": [
-          5,
-          210,
-          "https://drive.google.com/file/d/1i7b3NLsJJ6w2V3vmwjffr6PQwJPYvPhW/view?usp=drive_link",
-          4
-        ],
-        "Orange Dark choclate": [
-          11,
-          295.76,
-          1
-        ],
-        "Original instant coffee": [
-          8,
-          241.53,
-          1
-        ],
-        "Ouinoa paneer bowl": [
-          18,
-          150,
-          "https://drive.google.com/file/d/1Hnm9wBoS9ZjGdhyDV-_CDJmRFYu3v_Gs/view?usp=drive_link",
-          4
-        ],
-        "Proffee": [
-          16,
-          190,
-          1
-        ],
-        "Redbean egg bowl": [
-          18,
-          150,
-          "https://drive.google.com/file/d/1ER1WZeV_cORLvyXxQceOKINUdFOplAI9/view?usp=drive_link",
-          4
-        ],
-        "Sakkath Latte": [
-          4,
-          155,
-          "https://i.pinimg.com/originals/2c/9d/97/2c9d972ae2d5bc4eaa07009c3aed54d1.jpg",
-          "signature",
-          "veg",
-          "A rich, bold latte with a local twist.",
-          "product",
-          "Sakkath Latte",
-          "P0005",
-          "Sakkath Latte",
-          1,
-          "https://www.yout-ube.com/watch?v=UxwscVIZ8Qg",
-          true,
-          true,
-          4
-        ],
-        "Salted Caramel latte": [
-          4,
-          165,
-          4
-        ],
-        "TBSB": [
-          8,
-          381,
-          1
-        ],
-        "Tribal home blend (250gms)": [
-          8,
-          450,
-          1
-        ],
-        "Vanilla latte": [
-          4,
-          165,
-          "https://drive.google.com/file/d/1UbEIgtdmPl8ECWxREvIM7fZo044jKc_R/view?usp=drive_link",
-          4
-        ],
-        "Water bottle": [
-          15,
-          10,
-          4
-        ],
-        "Vanilla Instant Coffee": [
-          8,
-          250,
-          1
-        ],
-        "Surya Roast beans": [
-          8,
-          1
-        ],
-        "Rudhra Roast beans": [
-          8,
-          1
+        "City": [
+          "New York",
+          "London"
         ]
       }
     }
