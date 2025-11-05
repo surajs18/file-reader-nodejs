@@ -1,0 +1,442 @@
+{
+  "path": "./items.xlsx",
+  "sheets": [
+    {
+      "id": 0,
+      "name": "Items",
+      "data": [
+        {
+          "Name": "71% Dark chocolate",
+          "Category Id": 11,
+          "Price": 295.76,
+          "Original Price": 1
+        },
+        {
+          "Name": "Almond Instant coffee",
+          "Category Id": 8,
+          "Price": 250,
+          "Original Price": 1
+        },
+        {
+          "Name": "Americano",
+          "Category Id": 2,
+          "Price": 99,
+          "Original Price": 4
+        },
+        {
+          "Name": "Bada-mee",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": "https://drive.google.com/file/d/1R-XzViBw_4rRTVA8PpDrkTAspeMI0gsW/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Bahama Mama",
+          "Category Id": 3,
+          "Price": 200,
+          "Original Price": "https://drive.google.com/file/d/1Z9MYe1Ad4E9Wb-S68apRmX73LQduB3qs/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Bamboo notebook & pen",
+          "Category Id": 17,
+          "Price": 465,
+          "Original Price": 1
+        },
+        {
+          "Name": "Biscoff crumble brownie",
+          "Category Id": 7,
+          "Price": 120,
+          "Original Price": "https://drive.google.com/file/d/1xeESRgKuJecuWRjG3lijjGbdGK3AQX0z/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Butter coffee",
+          "Category Id": 2,
+          "Price": 120,
+          "Original Price": 4
+        },
+        {
+          "Name": "Cappuccino",
+          "Category Id": 4,
+          "Price": 155,
+          "Original Price": 4
+        },
+        {
+          "Name": "Caramel crème brulee",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Chilli cheese sandwich",
+          "Category Id": 7,
+          "Price": 140,
+          "Original Price": "https://drive.google.com/file/d/1zlIu6Is5UGMaFwvegy7mIKtkJL8DXISc/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Classic brownie",
+          "Category Id": 7,
+          "Price": 120,
+          "Original Price": "https://drive.google.com/file/d/1zlIu6Is5UGMaFwvegy7mIKtkJL8DXISc/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Classic Protien bowl",
+          "Category Id": 18,
+          "Price": 150,
+          "Original Price": "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Coffee cocoa",
+          "Category Id": 11,
+          "Price": 84.57,
+          "Original Price": 4
+        },
+        {
+          "Name": "Cold brew on rocks",
+          "Category Id": 3,
+          "Price": 200,
+          "Original Price": "https://drive.google.com/file/d/1qi25XQrc-tpu7e7euyaZppyqhhj5q0DJ/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Cranberry",
+          "Category Id": 11,
+          "Price": 84.57,
+          "Original Price": 1
+        },
+        {
+          "Name": "Creamy coriander bun",
+          "Category Id": 7,
+          "Price": 190,
+          "Original Price": "https://drive.google.com/file/d/10zH4qRvICk9lRc1whxNua4wkYdmNhMtQ/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Crème ambree",
+          "Category Id": 7,
+          "Price": 180,
+          "Original Price": "https://drive.google.com/file/d/1W3GFNqpAtaWji4GKfbeTCO4Vt2hMRCjE/view?usp=sharing",
+          "Image": 4
+        },
+        {
+          "Name": "Cremy Mushroom sandwich",
+          "Category Id": 7,
+          "Price": 140,
+          "Original Price": "https://drive.google.com/file/d/16DkKQkAPogk6cdzToouelZVN_MxhT4HX/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Double cocoa",
+          "Category Id": 11,
+          "Price": 84.57,
+          "Original Price": 1
+        },
+        {
+          "Name": "Espresso",
+          "Category Id": 2,
+          "Price": 70,
+          "Original Price": 4
+        },
+        {
+          "Name": "Extra cup",
+          "Category Id": 15,
+          "Price": 10,
+          "Original Price": 4
+        },
+        {
+          "Name": "Gud gum Lemon",
+          "Category Id": 12,
+          "Price": 83.9,
+          "Original Price": 1
+        },
+        {
+          "Name": "Gud gum mint",
+          "Category Id": 12,
+          "Price": 83.9,
+          "Original Price": 1
+        },
+        {
+          "Name": "Gud gum Rasberry",
+          "Category Id": 12,
+          "Price": 83.9,
+          "Original Price": 1
+        },
+        {
+          "Name": "Gud gum Straberry",
+          "Category Id": 12,
+          "Price": 83.9,
+          "Original Price": 1
+        },
+        {
+          "Name": "Hazelnut dark choclate",
+          "Category Id": 11,
+          "Price": 317.8,
+          "Original Price": 1
+        },
+        {
+          "Name": "Hazelnut instant coffee",
+          "Category Id": 8,
+          "Price": 250,
+          "Original Price": 1
+        },
+        {
+          "Name": "Hot Chocolate",
+          "Category Id": 6,
+          "Price": 290,
+          "Original Price": "https://thehiddenveggies.com/wp-content/uploads/2020/12/vegan-hot-chocolate-sq.jpg",
+          "Image": "chocolate",
+          "Tag": "veg",
+          "Food Type": "Rich and velvety hot chocolate for non-coffee lovers.",
+          "Description": "product",
+          "Item Type": "Hot Chocolate",
+          "Shortname": "P0003",
+          "Pos Code": "Hot Chocolate",
+          "Handle": 1,
+          "Sort Order": "https://www.yout-ube.com/watch?v=RcywJvBZsY8",
+          "Video": true,
+          "Is Active": true,
+          "Is Customizable": 4
+        },
+        {
+          "Name": "Iced almond Latte",
+          "Category Id": 5,
+          "Price": 149,
+          "Original Price": "https://drive.google.com/file/d/1R-XzViBw_4rRTVA8PpDrkTAspeMI0gsW/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Iced Americano",
+          "Category Id": 3,
+          "Price": 120,
+          "Original Price": 4
+        },
+        {
+          "Name": "iced caramel latte",
+          "Category Id": 5,
+          "Price": 190,
+          "Original Price": "https://drive.google.com/file/d/1w7xG2yfzUQT9wqIdqfFDsab2cyfhey9s/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Iced chocolate",
+          "Category Id": 6,
+          "Price": 290,
+          "Original Price": "https://drive.google.com/file/d/1jUVfMsx6sa_g26YP5ioclGbtl0kQYYYR/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Iced Hazelnut Latte",
+          "Category Id": 5,
+          "Price": 190,
+          "Original Price": "https://drive.google.com/file/d/1OLBZROLSJ5k0IjmMa542lfQEBKz5HIvR/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Iced mocha",
+          "Category Id": 5,
+          "Price": 190,
+          "Original Price": 4
+        },
+        {
+          "Name": "Iced sakkath latte",
+          "Category Id": 5,
+          "Price": 190,
+          "Original Price": 4
+        },
+        {
+          "Name": "Iced vanilla latte",
+          "Category Id": 5,
+          "Price": 190,
+          "Original Price": "https://drive.google.com/file/d/1cTQZI_DgfOPCxREPgjeXDSd0dxtTI3EI/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Iced vietnamese",
+          "Category Id": 5,
+          "Price": 210,
+          "Original Price": "https://drive.google.com/file/d/1P28GWSLk1oyUaYZyWN0d4CjnP0gC2d1-/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Korean crèam cheese",
+          "Category Id": 7,
+          "Price": 175,
+          "Original Price": "https://drive.google.com/file/d/1cYq3rdFh7nqGoBjjC2EtjjC932txXPFq/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Malnad Magic",
+          "Category Id": 4,
+          "Price": 120,
+          "Original Price": "https://drive.google.com/file/d/1urS5cUJihnl2TZrCDZUwXIxV-kBxoDif/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Mocha mystery",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": "https://drive.google.com/file/d/1U8zne6k1PWunSP6M9-EsM1J5U6CkVWpj/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Mushroom bomb",
+          "Category Id": 7,
+          "Price": 180,
+          "Original Price": "https://drive.google.com/file/d/1Jytv7r7sbWjlnZ3w1YhqljizLV2c6-Gt/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Northern Lights",
+          "Category Id": 3,
+          "Price": 220,
+          "Original Price": "https://plantslife.me/wp-content/uploads/2025/02/danrus29_The_Benefits_of_Coffee_with_Cloves_and_How_to_Make_It_ef08f885-d3b2-4477-8edc-501247eca349-768x768.png",
+          "Image": "classic",
+          "Tag": "veg",
+          "Food Type": "Strong black coffee inspired by Nordic brews.",
+          "Description": "product",
+          "Item Type": "Northern Lights",
+          "Shortname": "P0002",
+          "Pos Code": "Northern Lights",
+          "Handle": 1,
+          "Sort Order": "https://www.yout-ube.com/watch?v=UxwscVIZ8Qg",
+          "Video": true,
+          "Is Active": 4
+        },
+        {
+          "Name": "Nutella lava brownie",
+          "Category Id": 7,
+          "Price": 140,
+          "Original Price": "https://drive.google.com/file/d/1ibS3P0hAaDYPKhG8xk7WiBV5-tqcxUmI/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Nutty Nirvana",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": "https://drive.google.com/file/d/1OLBZROLSJ5k0IjmMa542lfQEBKz5HIvR/view?usp=drive_link",
+          "Image": "nutty",
+          "Tag": "veg",
+          "Food Type": "A nut-flavored coffee with creamy milk.",
+          "Description": "product",
+          "Item Type": "Nutty Nirvana",
+          "Shortname": "P0001",
+          "Pos Code": "Nutty Nirvana",
+          "Handle": 1,
+          "Sort Order": "https://www.yout-ube.com/watch?v=RcywJvBZsY8",
+          "Video": true,
+          "Is Active": true,
+          "Is Customizable": 4
+        },
+        {
+          "Name": "OG cold coffee",
+          "Category Id": 5,
+          "Price": 210,
+          "Original Price": "https://drive.google.com/file/d/1i7b3NLsJJ6w2V3vmwjffr6PQwJPYvPhW/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Orange Dark choclate",
+          "Category Id": 11,
+          "Price": 295.76,
+          "Original Price": 1
+        },
+        {
+          "Name": "Original instant coffee",
+          "Category Id": 8,
+          "Price": 241.53,
+          "Original Price": 1
+        },
+        {
+          "Name": "Ouinoa paneer bowl",
+          "Category Id": 18,
+          "Price": 150,
+          "Original Price": "https://drive.google.com/file/d/1Hnm9wBoS9ZjGdhyDV-_CDJmRFYu3v_Gs/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Proffee",
+          "Category Id": 16,
+          "Price": 190,
+          "Original Price": 1
+        },
+        {
+          "Name": "Redbean egg bowl",
+          "Category Id": 18,
+          "Price": 150,
+          "Original Price": "https://drive.google.com/file/d/1ER1WZeV_cORLvyXxQceOKINUdFOplAI9/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Sakkath Latte",
+          "Category Id": 4,
+          "Price": 155,
+          "Original Price": "https://i.pinimg.com/originals/2c/9d/97/2c9d972ae2d5bc4eaa07009c3aed54d1.jpg",
+          "Image": "signature",
+          "Tag": "veg",
+          "Food Type": "A rich, bold latte with a local twist.",
+          "Description": "product",
+          "Item Type": "Sakkath Latte",
+          "Shortname": "P0005",
+          "Pos Code": "Sakkath Latte",
+          "Handle": 1,
+          "Sort Order": "https://www.yout-ube.com/watch?v=UxwscVIZ8Qg",
+          "Video": true,
+          "Is Active": true,
+          "Is Customizable": 4
+        },
+        {
+          "Name": "Salted Caramel latte",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": 4
+        },
+        {
+          "Name": "TBSB",
+          "Category Id": 8,
+          "Price": 381,
+          "Original Price": 1
+        },
+        {
+          "Name": "Tribal home blend (250gms)",
+          "Category Id": 8,
+          "Price": 450,
+          "Original Price": 1
+        },
+        {
+          "Name": "Vanilla latte",
+          "Category Id": 4,
+          "Price": 165,
+          "Original Price": "https://drive.google.com/file/d/1UbEIgtdmPl8ECWxREvIM7fZo044jKc_R/view?usp=drive_link",
+          "Image": 4
+        },
+        {
+          "Name": "Water bottle",
+          "Category Id": 15,
+          "Price": 10,
+          "Original Price": 4
+        },
+        {
+          "Name": "Vanilla Instant Coffee",
+          "Category Id": 8,
+          "Price": 250,
+          "Original Price": 1
+        },
+        {
+          "Name": "Surya Roast beans",
+          "Category Id": 8,
+          "Price": 1
+        },
+        {
+          "Name": "Rudhra Roast beans",
+          "Category Id": 8,
+          "Price": 1
+        }
+      ]
+    }
+  ]
+}
