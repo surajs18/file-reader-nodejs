@@ -1,0 +1,30 @@
+{
+  "name": "csv-reader",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start:index": "npx tsx index.ts",
+    "start:advanced": "npx tsx index-advanced.ts",
+    "start:enhanced": "npx tsx index-advanced.ts enhanced",
+    "start:performance": "npx tsx index-advanced.ts performance",
+    "start:errors": "npx tsx index-advanced.ts errors",
+    "start:custom": "npx tsx index-advanced.ts custom",
+    "start:all": "npx tsx index-advanced.ts all",
+    "type-check": "tsc --noEmit",
+    "build": "tsc",
+    "build:parser": "tsc csv-parser.ts --outDir ./dist --target ES2022 --module ESNext --moduleResolution node",
+    "dev": "npx tsx index.ts"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "author": "suraj",
+  "license": "ISC"
+}

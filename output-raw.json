@@ -1,0 +1,25 @@
+{
+  "data": [
+    {
+      "Name": "John",
+      "Age": 25,
+      "City": "New York"
+    },
+    {
+      "Name": "Jane",
+      "Age": 30,
+      "City": "London"
+    }
+  ],
+  "rowCount": 2,
+  "headers": [
+    "Name",
+    "Age",
+    "City"
+  ],
+  "metadata": {
+    "delimiter": ",",
+    "hasHeaders": true,
+    "processedAt": "2025-11-05T10:08:38.388Z"
+  }
+}
