@@ -10,6 +10,12 @@
     "forceConsistentCasingInFileNames": true,
     "typeRoots": ["./types", "./node_modules/@types"]
   },
-  "include": ["**/*.ts", "**/*.js"],
+  "include": [
+    "**/*.ts",
+    "**/*.js",
+    "types.ts",
+    "index.test",
+    "example-with-types.test"
+  ],
   "exclude": ["node_modules"]
 }

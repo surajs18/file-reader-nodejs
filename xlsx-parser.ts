@@ -1,21 +1,25 @@
 import xlsx from "xlsx-to-json-parser";
-import fs from "fs";
-
-// const json = await xlsx.parse({
-//   path: "./Rate_Sheet.xlsx",Tribal_Brew, items
-//   password: "",
-// });
-// Get reading mode from command line arguments or use default
-// Usage: node v1.js vertical|horizontal|raw
-const readingMode = process.argv[2] || null; // Default to raw format if no argument provided
-
-const json = await xlsx.parse({
-  path: "./items.xlsx",
-  password: "",
-});
+import { writeFileSync } from "fs";
+import type {
+  CellNode,
+  RowNode,
+  SheetNode,
+  ParseResult,
+  ProcessedCell,
+  ProcessedRow,
+  ProcessedSheet,
+  ProcessedExcelData,
+  VerticalSheet,
+  HorizontalSheet,
+  VerticalProcessedData,
+  HorizontalProcessedData,
+  RichTextFragment,
+  RichTextValue,
+  ParseOptions,
+} from "./types";
 
 // Function to extract text from RichTextFragment (fallback method)
-const extractFromRichTextFragment = (fragment) => {
+const extractFromRichTextFragment = (fragment: RichTextFragment): string => {
   if (!fragment || typeof fragment !== "object") return "";
 
   // Try various methods to get text from the fragment
@@ -30,7 +34,7 @@ const extractFromRichTextFragment = (fragment) => {
 };
 
 // Function to extract plain text from complex cell values
-const extractPlainText = (value) => {
+const extractPlainText = (value: any): string | number | boolean => {
   if (value === null || value === undefined) {
     return "";
   }
@@ -46,49 +50,54 @@ const extractPlainText = (value) => {
 
   // If it's a rich text object, try to extract the text
   if (typeof value === "object") {
+    const richTextValue = value as RichTextValue;
+
     // Handle RichText objects - they have a text() method
     if (
-      value._node &&
-      Array.isArray(value._node) &&
-      typeof value.text === "function"
+      richTextValue._node &&
+      Array.isArray(richTextValue._node) &&
+      typeof richTextValue.text === "function"
     ) {
-      return value.text();
+      return richTextValue.text();
     }
 
     // Handle RichText objects with _node arrays containing RichTextFragments (fallback)
-    if (value._node && Array.isArray(value._node)) {
-      return value._node
+    if (richTextValue._node && Array.isArray(richTextValue._node)) {
+      return richTextValue._node
         .map((fragment) => extractFromRichTextFragment(fragment))
         .filter((text) => text.length > 0)
         .join("");
     }
 
     // Check for rich text fragments array
-    if (value._richTextFragments && Array.isArray(value._richTextFragments)) {
-      return value._richTextFragments
+    if (
+      richTextValue._richTextFragments &&
+      Array.isArray(richTextValue._richTextFragments)
+    ) {
+      return richTextValue._richTextFragments
         .map((fragment) => extractFromRichTextFragment(fragment))
         .filter((text) => text.length > 0)
         .join("");
     }
 
     // Check if it has a text property
-    if (value.text !== undefined) {
-      return value.text;
+    if (richTextValue.text !== undefined) {
+      return richTextValue.text as string;
     }
 
     // Check if it has _text property (internal property)
-    if (value._text !== undefined) {
-      return value._text;
+    if (richTextValue._text !== undefined) {
+      return richTextValue._text;
     }
 
     // Check for value property
-    if (value.value !== undefined) {
-      return extractPlainText(value.value);
+    if (richTextValue.value !== undefined) {
+      return extractPlainText(richTextValue.value);
     }
 
     // Check for _value property
-    if (value._value !== undefined) {
-      return extractPlainText(value._value);
+    if (richTextValue._value !== undefined) {
+      return extractPlainText(richTextValue._value);
     }
 
     // If it's an array of rich text fragments, concatenate them
@@ -106,8 +115,8 @@ const extractPlainText = (value) => {
       "_content",
     ];
     for (const prop of textProps) {
-      if (value[prop] !== undefined) {
-        return extractPlainText(value[prop]);
+      if ((richTextValue as any)[prop] !== undefined) {
+        return extractPlainText((richTextValue as any)[prop]);
       }
     }
 
@@ -121,10 +130,10 @@ const extractPlainText = (value) => {
 
     // If it has a toString method, use it
     if (
-      typeof value.toString === "function" &&
-      value.toString !== Object.prototype.toString
+      typeof richTextValue.toString === "function" &&
+      richTextValue.toString !== Object.prototype.toString
     ) {
-      const stringified = value.toString();
+      const stringified = richTextValue.toString();
       if (stringified !== "[object Object]") {
         return stringified;
       }
@@ -138,14 +147,15 @@ const extractPlainText = (value) => {
 };
 
 // Function to map data vertically (first row as keys)
-const mapVertically = (sheet) => {
-  const cleanedRows = sheet.rows?.map((row) => ({
-    id: row.id,
-    cells: row.cells?.map((cell) => ({
-      id: cell.id,
-      value: extractPlainText(cell.value),
-    })),
-  }));
+const mapVertically = (sheet: SheetNode): Record<string, any>[] => {
+  const cleanedRows: ProcessedRow[] =
+    sheet.rows?.map((row) => ({
+      id: row.id,
+      cells: row.cells?.map((cell) => ({
+        id: cell.id,
+        value: extractPlainText(cell.value),
+      })),
+    })) || [];
 
   if (!cleanedRows || cleanedRows.length === 0) return [];
 
@@ -154,14 +164,14 @@ const mapVertically = (sheet) => {
   const headers = headerRow.cells?.map((cell) => cell.value) || [];
 
   // Map remaining rows using headers as keys
-  const mappedData = [];
+  const mappedData: Record<string, any>[] = [];
   for (let i = 1; i < cleanedRows.length; i++) {
     const row = cleanedRows[i];
-    const rowData = {};
+    const rowData: Record<string, any> = {};
 
     row.cells?.forEach((cell, index) => {
       const header = headers[index] || `Column_${cell.id}`;
-      rowData[header] = cell.value;
+      rowData[String(header)] = cell.value;
     });
 
     mappedData.push(rowData);
@@ -171,18 +181,19 @@ const mapVertically = (sheet) => {
 };
 
 // Function to map data horizontally (first column as keys)
-const mapHorizontally = (sheet) => {
-  const cleanedRows = sheet.rows?.map((row) => ({
-    id: row.id,
-    cells: row.cells?.map((cell) => ({
-      id: cell.id,
-      value: extractPlainText(cell.value),
-    })),
-  }));
+const mapHorizontally = (sheet: SheetNode): Record<string, any> => {
+  const cleanedRows: ProcessedRow[] =
+    sheet.rows?.map((row) => ({
+      id: row.id,
+      cells: row.cells?.map((cell) => ({
+        id: cell.id,
+        value: extractPlainText(cell.value),
+      })),
+    })) || [];
 
   if (!cleanedRows || cleanedRows.length === 0) return {};
 
-  const mappedData = {};
+  const mappedData: Record<string, any> = {};
 
   cleanedRows.forEach((row) => {
     if (row.cells && row.cells.length > 0) {
@@ -191,15 +202,15 @@ const mapHorizontally = (sheet) => {
 
       // If there's only one other cell, use its value directly
       if (row.cells.length === 2) {
-        mappedData[key] = row.cells[1].value;
+        mappedData[String(key)] = row.cells[1].value;
       }
       // If there are multiple cells, create an array of values (excluding the first key cell)
       else if (row.cells.length > 2) {
-        mappedData[key] = row.cells.slice(1).map((cell) => cell.value);
+        mappedData[String(key)] = row.cells.slice(1).map((cell) => cell.value);
       }
       // If there's only the key cell, set value to empty string
       else {
-        mappedData[key] = "";
+        mappedData[String(key)] = "";
       }
     }
   });
@@ -208,7 +219,7 @@ const mapHorizontally = (sheet) => {
 };
 
 // Function to clean the JSON data to contain only plain text (raw format)
-const cleanJsonDataRaw = (data) => {
+const cleanJsonDataRaw = (data: ParseResult): ProcessedExcelData => {
   return {
     path: data.path,
     sheets: data.sheets?.map((sheet) => ({
@@ -226,7 +237,10 @@ const cleanJsonDataRaw = (data) => {
 };
 
 // Function to process data based on reading mode
-const processData = (data, mode) => {
+const processData = (
+  data: ParseResult,
+  mode: "vertical" | "horizontal" | null
+): ProcessedExcelData | VerticalProcessedData | HorizontalProcessedData => {
   switch (mode) {
     case "vertical":
       return {
@@ -253,24 +267,46 @@ const processData = (data, mode) => {
   }
 };
 
-// Process the data based on the reading mode
-const processedJson = processData(json, readingMode);
+/**
+ * Parse an Excel file and convert it to JSON
+ * @param options - Configuration options
+ * @param options.path - Path to the Excel file
+ * @param options.password - Password for password-protected files
+ * @param options.mode - Reading mode: "vertical", "horizontal", or null for raw
+ * @param options.outputFile - Output file path (optional)
+ * @returns Parsed JSON data
+ */
+export const parseExcel = async (
+  options: ParseOptions
+): Promise<
+  ProcessedExcelData | VerticalProcessedData | HorizontalProcessedData
+> => {
+  const { path, password = "", mode = null, outputFile = null } = options;
 
-try {
-  fs.writeFileSync("output.json", JSON.stringify(processedJson, null, 2));
-  console.log(
-    `✅ Data processed in "${
-      readingMode || "raw"
-    }" mode and written to output.json`
-  );
+  // Parse the Excel file
+  const json: ParseResult = await xlsx.parse({ path, password });
 
-  // Show usage information
-  if (!process.argv[2]) {
-    console.log("\n📝 Usage:");
-    console.log("  node v1.js vertical   - First row as column headers");
-    console.log("  node v1.js horizontal - First column as row keys");
-    console.log("  node v1.js raw        - Raw cell structure (default)");
+  // Process the data based on mode
+  const processedJson = processData(json, mode);
+
+  // Write to file if outputFile is specified
+  if (outputFile) {
+    writeFileSync(outputFile, JSON.stringify(processedJson, null, 2));
+    console.log(
+      `✅ Data processed in "${
+        mode || "raw"
+      }" mode and written to ${outputFile}`
+    );
   }
-} catch (error) {
-  console.error("Error writing JSON:", error);
-}
+
+  return processedJson;
+};
+
+// Export individual functions for more granular control
+export {
+  processData,
+  mapVertically,
+  mapHorizontally,
+  cleanJsonDataRaw,
+  extractPlainText,
+};
